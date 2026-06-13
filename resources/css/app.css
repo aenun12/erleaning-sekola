@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    /* ---- Sidebar nav items ---- */
+    .nav-item {
+        @apply flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition-all duration-150 cursor-pointer;
+    }
+    .nav-default {
+        @apply text-slate-600 hover:bg-slate-100 hover:text-slate-900;
+    }
+    .nav-active {
+        @apply bg-blue-50 text-blue-700;
+    }
+    .nav-icon {
+        @apply w-8 h-8 flex items-center justify-center rounded-lg flex-shrink-0 transition-colors;
+    }
+    .nav-icon-default {
+        @apply bg-slate-100 text-slate-500 group-hover:bg-slate-200 group-hover:text-slate-700;
+    }
+    .nav-icon-active {
+        @apply bg-blue-100 text-blue-600;
+    }
+    .nav-label {
+        @apply flex-1 truncate;
+    }
+
+    /* ---- Sidebar sub-items ---- */
+    .sub-item {
+        @apply flex items-center gap-2.5 px-3 py-2 rounded-lg text-sm transition-all duration-150;
+    }
+    .sub-default {
+        @apply text-slate-500 hover:text-slate-800 hover:bg-slate-100;
+    }
+    .sub-active {
+        @apply text-blue-600 font-semibold bg-blue-50;
+    }
+}
